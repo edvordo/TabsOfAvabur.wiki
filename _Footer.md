@@ -1,0 +1,1 @@
+Tabs of Avabur &copy; edvordo 2016 | Custom script for [Relics of Avabur](https://avabur.com/)
