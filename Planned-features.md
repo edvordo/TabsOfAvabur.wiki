@@ -1,6 +1,6 @@
 Here are some planned features I'll implement when I get the time to do it.
 
-Please try not to ask for them, you may get ignored :(
+Please try not to ask for them, you may just get redirected here :thought_balloon: 
 
 * Select whether chat notifications (e.g.: calc) go under main or under currently selected tab
 * Sorting Harvestron loots into their own channel (ft. klein)
