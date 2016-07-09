@@ -9,3 +9,7 @@ Yes! If for some reason it doesn't, load the town hall, which updates the intern
  * **I don't like the color of channel group tab. How can I change it?**
 
 At this point, there is no option to change it. This feature is however planned for future versions!
+
+ * **I'm getting double tabs, duplicating themselves?! Am I seeing double?**
+
+Unlikely! The reason this may be happening is that if you had the previous version of ToA installed in your Script Manager ( Tampermonkey ), the installation link from github created a new entry for ToA. Basicall, check whether you are not running two ToAs at the same time!
