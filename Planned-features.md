@@ -7,3 +7,4 @@ Please try not to ask for them, you may just get redirected here :thought_balloo
 * <s>Choosing a color of channel group tab</s> done with v3.0.6 :)
 * <s>Choosing a default channel for a group</s> done with v3.0.4 :)
 * defining an order of tabs they appear above chat messages (ft. enzero)
+* remove WIP from channel merger
