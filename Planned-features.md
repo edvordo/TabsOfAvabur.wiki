@@ -8,3 +8,4 @@ Please try not to ask for them, you may just get redirected here :thought_balloo
 * <s>Choosing a default channel for a group</s> done with v3.0.4 :)
 * defining an order of tabs they appear above chat messages (ft. enzero)
 * remove WIP from channel merger
+* When focused on #WhispersLog tab, prefill message input with `/r` (optionable) (alzo after send) (ft. LordHemlock)
