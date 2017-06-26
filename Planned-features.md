@@ -9,3 +9,4 @@ Please try not to ask for them, you may just get redirected here :thought_balloo
 * defining an order of tabs they appear above chat messages (ft. enzero)
 * remove WIP from channel merger
 * When focused on #WhispersLog tab, prefill message input with `/r` (optionable) (alzo after send) (ft. LordHemlock)
+* Option whether to keep/reopen/recreate tabs from last session/refresh (ft. surgeslayer)
