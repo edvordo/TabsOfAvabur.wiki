@@ -1,1 +1,0 @@
-[Project activity/tasks](https://github.com/edvordo/TabsOfAvabur/projects/1)
